@@ -14,8 +14,8 @@ time stop. Tiny pacing probes guarantee the 20-coin round-trip guardrail in a
 quiet window. Deterministic: no clock, no randomness, pure function of the batch
 stream.
 
-On the dev window (grade-local, process driver): net PnL +0.294 SOL over
-82 round trips / 71 coins, max drawdown 3.3%, guardrails met.
+On the dev window (grade-local, process driver): net PnL +0.390 SOL over
+83 round trips / 71 coins, max drawdown 3.2%, guardrails met.
 
 ## Run it
 
